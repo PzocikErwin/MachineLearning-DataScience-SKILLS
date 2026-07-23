@@ -122,6 +122,22 @@ Cuando los datos dejan de ser puramente tabulares estructurados (imágenes, audi
 
 ---
 
+## 🤖 6.5. IA Generativa y Agentes (Paradigma Moderno)
+
+Con el auge de los LLMs, el desarrollo de ML ha integrado nuevos paradigmas centrados en la recuperación de información y el razonamiento autónomo.
+
+*   **Embeddings y Bases de Datos Vectoriales**:
+    *   *Concepto*: Representaciones numéricas densas de texto/imágenes que capturan significado semántico.
+    *   *Finalidad*: Búsqueda semántica, recuperación de información para RAG (Retrieval-Augmented Generation) y sistemas de recomendación modernos.
+*   **RAG (Retrieval-Augmented Generation)**:
+    *   *Finalidad*: Mitigar alucinaciones de los LLMs proporcionándoles contexto factual extraído de una base de conocimiento (Vector DB) en tiempo real.
+*   **Sistemas Multi-Agente (Orquestación)**:
+    *   *Finalidad*: Dividir tareas complejas en agentes especializados (ej. un agente investigador, un agente programador, un agente revisor). Utilizan grafos de estados (LangGraph) para memoria y control de flujo.
+*   **Ingeniería de Prompts y Structured Outputs**:
+    *   *Finalidad*: Guiar el comportamiento del modelo y forzar salidas estructuradas (JSON/Pydantic) para integrarlo en pipelines de software tradicional.
+
+---
+
 ## 📊 7. Guía de Selección de Métricas de Evaluación
 
 La elección de la métrica debe estar alineada con el objetivo de negocio.
@@ -141,3 +157,11 @@ La elección de la métrica debe estar alineada con el objetivo de negocio.
 
 ### Clustering
 *   **Silhouette Coefficient (Coeficiente de Silueta)**: Mide la cohesión interna del clúster y la separación con otros clústeres. Rango de -1 a 1 (1 es ideal).
+
+### IA Generativa y LLMs
+*   **LLM-as-a-judge**: Utilizar un modelo superior (ej. GPT-4, Claude 3.5 Sonnet) con un prompt de evaluación (rubrica) para puntuar la salida de otro modelo basándose en criterios de exactitud, relevancia o tono.
+*   **Métricas RAG (RAGAS / Trulens)**:
+    *   *Context Precision*: ¿Los fragmentos recuperados son relevantes para la pregunta?
+    *   *Answer Relevance*: ¿La respuesta generada responde directamente a la pregunta?
+    *   *Faithfulness (Fidelidad)*: ¿La respuesta se basa estrictamente en el contexto proporcionado (evitando alucinaciones)?
+*   **Perplejidad (Perplexity)**: Métrica clásica para medir qué tan bien un modelo predice la siguiente palabra (valores más bajos son mejores). Útil en el pre-entrenamiento o fine-tuning.
