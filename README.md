@@ -1,60 +1,69 @@
 # 🧠 MachineLearning & DataScience SKILLS
 
-Este repositorio contiene una selección curada de **habilidades (skills) de Machine Learning, Ciencia de Datos y MLOps** para el asistente de programación agentico **Antigravity**.
+This repository contains a curated selection of **Machine Learning, Data Science, MLOps, Agent Orchestration, and Generative AI skills** for the **Antigravity** agentic programming assistant.
 
-Está diseñado para servir como un espacio de trabajo atómico y autocontenido que optimiza el **Token Budget** durante el desarrollo de proyectos puramente de datos.
-
----
-
-## 📂 Estructura del Repositorio
-
-El repositorio incluye 30 elementos organizados de la siguiente manera:
-
-*   **[ml_theory_and_model_selection.md](ml_theory_and_model_selection.md)**: Guía teórica centralizada sobre taxonomía de ML, clasificación y regresión, agrupamiento (clustering), reducción de dimensionalidad, arquitecturas de Deep Learning (CNN, LSTM, Transformers) y selección de métricas.
-
-### 🤖 1. Machine Learning & Inteligencia Artificial
-*   `scikit-learn`: Modelado predictivo y ML clásico (regresión, clasificación, bosques aleatorios, SVM).
-*   `ml-engineer`: Sistemas de Deep Learning en producción (PyTorch 2.x, TensorFlow, entrenamiento distribuido).
-*   `data-scientist`: Análisis exploratorio de datos (EDA), estadística aplicada e hipótesis.
-*   `statsmodels`: Modelado estadístico riguroso en Python.
-*   `vector-database-engineer`: Índices vectoriales y similitud semántica.
-*   `rag-implementation`: Ingesta y flujos RAG de extremo a extremo.
-*   `rag-engineer`: Patrones avanzados de arquitectura RAG.
-
-### 📊 2. Procesamiento de Datos y Visualización
-*   `polars`: Manipulación rápida de datos con DataFrames de Polars.
-*   `matplotlib`: Generación de gráficos estáticos y curvas de aprendizaje.
-*   `plotly`: Visualizaciones dinámicas e interactivas.
-*   `dbt-transformation-patterns`: Ingeniería y modelado de datos modular con dbt.
-*   `database-design`: Diseño de esquemas de bases de datos relacionales y de almacenamiento.
-*   `postgresql-optimization`: Optimización de consultas SQL complejas e indexación.
-
-### ⚙️ 3. MLOps, DevOps e Infraestructura
-*   `ml-pipeline-workflow`: Tuberías de automatización de MLOps de extremo a extremo.
-*   `docker-expert`: Contenedores reproducibles para modelos y runners.
-*   `gitops-workflow`: Despliegue continuo de microservicios de inferencia.
-*   `observability-engineer`: Observabilidad y detección de desviaciones de datos (data drift).
-*   `grafana-dashboards`: Monitoreo de salud e infraestructura.
-*   `cost-optimization`: Optimización de costes de almacenamiento e instancias GPU.
-
-### 🛠️ 4. Arquitectura de Sistemas y Metodología
-*   `senior-architect` & `backend-architect`: Estructuración de capas de datos y servicios.
-*   `architecture-decision-records`: Registro de trade-offs de diseño (ADRs).
-*   `mermaid-expert`: Diagramas de flujo y arquitectura en markdown.
-*   `code-reviewer`: Auditoría de calidad de código analítico.
-*   `systematic-debugging`: Depuración científica paso a paso de bugs complejos.
-*   `planning-with-files`: Gestión estructurada de hitos de experimentación.
-*   `satori` & `explain-like-socrates`: Frameworks cognitivos de razonamiento.
-
-### 🧪 5. Testing & Calidad
-*   `tdd-workflow`: Desarrollo Guiado por Pruebas (TDD) para código desacoplado.
-*   `python-testing-patterns`: Pruebas de software en Python utilizando `pytest`.
+It is designed to serve as an atomic and self-contained workspace that optimizes the **Token Budget** during the development of purely data-driven projects.
 
 ---
 
-## 🚀 Cómo usar este Repositorio
+## 📂 Repository Structure
 
-Puedes copiar las skills de este repositorio a tu carpeta de configuración local de Antigravity:
-`C:\Users\<tu-usuario>\.gemini\config\skills`
+The repository includes elements organized as follows:
 
-Y agregarlas a tu archivo `$whitelist` en tu script de filtrado para mantenerlas siempre activas durante tus sesiones de Ciencia de Datos.
+*   **[ml_theory_and_model_selection.md](ml_theory_and_model_selection.md)**: Centralized theoretical guide on ML taxonomy, Deep Learning, RAG, and metric selection.
+
+### 🤖 1. Machine Learning & Traditional AI
+*   `scikit-learn`: Predictive modeling and classical ML (regression, classification, random forests, SVM).
+*   `ml-engineer`: Deep Learning systems in production (PyTorch 2.x, TensorFlow, distributed training).
+*   `data-scientist`: Exploratory Data Analysis (EDA), applied statistics, and hypothesis testing.
+*   `statsmodels`: Rigorous statistical modeling in Python.
+*   `vector-database-engineer`: Vector indices and semantic similarity.
+*   `rag-implementation`: End-to-end RAG pipelines and ingestion.
+*   `rag-engineer`: Advanced RAG architecture patterns.
+
+### 🧠 2. AI Engineering, LLMs & Autonomous Agents [NEW]
+*   `ai-engineer`: Building production-ready LLM applications, advanced RAG systems, and multimodal AI.
+*   `multi-agent-architect`: Design and optimization of production multi-agent systems with LangGraph and LangChain.
+*   `agent-orchestrator`: Orchestration of multi-skill workflows, capabilities, and technical agent coordination.
+*   `prompt-engineering-patterns`: Advanced prompt engineering patterns (hallucination minimization, output structuring).
+*   `advanced-evaluation` / `agent-evaluation`: LLM-as-a-judge metrics, bias mitigation, and agent benchmarking.
+*   `deep-research`: Deep autonomous research tasks (planning, information synthesis, and reporting).
+
+### 📊 3. Data Processing and Visualization
+*   `pandas-expert`: Advanced data manipulation, vectorization, and memory optimization.
+*   `polars`: Fast data manipulation with Polars DataFrames.
+*   `matplotlib`: Generation of static plots and learning curves.
+*   `plotly`: Dynamic and interactive visualizations.
+*   `dbt-transformation-patterns`: Modular data modeling and engineering with dbt.
+*   `database-design`: Relational and storage database schema design.
+*   `postgresql-optimization`: Optimization of complex SQL queries and indexing.
+
+### ⚙️ 4. MLOps, DevOps & Infrastructure
+*   `ml-pipeline-workflow`: End-to-end MLOps automation pipelines.
+*   `docker-expert`: Reproducible containers for models and runners.
+*   `gitops-workflow`: Continuous deployment of inference microservices.
+*   `observability-engineer`: Observability and data drift detection.
+*   `grafana-dashboards`: Infrastructure and health monitoring.
+*   `cost-optimization`: Cost optimization for storage and GPU instances.
+
+### 🛠️ 5. Systems Architecture & Methodology
+*   `senior-architect` & `backend-architect`: Structuring of data and service layers.
+*   `architecture-decision-records`: Design trade-off logs (ADRs).
+*   `mermaid-expert`: Flowcharts and architecture diagrams in markdown.
+*   `code-reviewer`: Analytical code quality auditing.
+*   `systematic-debugging`: Step-by-step scientific debugging of complex bugs.
+*   `planning-with-files`: Structured management of experimentation milestones.
+*   `satori` & `explain-like-socrates`: Cognitive reasoning frameworks.
+
+### 🧪 6. Testing & Quality
+*   `tdd-workflow`: Test-Driven Development (TDD) for decoupled code.
+*   `python-testing-patterns`: Software testing in Python using `pytest`.
+
+---
+
+## 🚀 How to use this Repository
+
+You can copy the skills from this repository to your local Antigravity configuration folder:
+`C:\Users\<your-username>\.gemini\config\skills`
+
+And add them to your `$whitelist` file in your filtering script to keep them always active during your Data Science and AI sessions.
